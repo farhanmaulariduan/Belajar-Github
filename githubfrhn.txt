@@ -4,3 +4,4 @@ untuk belajar github harus mengetahui beberapa terminologi berikut
 3. Branch
 4. marge
 5. p
+6. delete
